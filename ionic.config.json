@@ -1,0 +1,7 @@
+{
+  "name": "novoPoke",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

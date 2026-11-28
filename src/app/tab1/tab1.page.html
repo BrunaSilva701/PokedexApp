@@ -1,0 +1,46 @@
+<ion-header [translucent]="false">
+  <ion-toolbar>
+    <ion-title>Pokémon App</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+      <ion-button
+        expand="block"
+        fill="solid"
+        (click)="buscarPokemon()"
+        [disabled]="carregando"
+      >
+        {{ carregando ? 'Buscando...' : 'Buscar Pokémon' }}
+        <ion-icon name="search" slot="end"></ion-icon>
+      </ion-button>
+
+  <ion-text color="danger" *ngIf="erro">
+    <p>{{ erro }}</p>
+  </ion-text>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>{{ pokemon.name | uppercase }}</ion-card-title>
+      <ion-img
+        alt="Imagem do Pokémon"
+        [src]="pokemon.front_default">
+      </ion-img>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-list>
+        <ion-item>
+          <ion-label>Qtd Abilities: {{ pokemon.abilities }}</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>Height: {{ pokemon.height }}</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>Weight: {{ pokemon.weight }} kg</ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
