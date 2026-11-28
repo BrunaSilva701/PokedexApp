@@ -23,9 +23,12 @@ Aplicativo mobile que consulta a  API PokéAPI e apresenta informações de Pok�
 - CSS
 
 ## Criação do projeto
-ionic start myApp tabs
+1. npm install -g @ionic/cli
+2. ionic start [NOME] tabs --type angular
+3. cd NOME
+4. ionic serve
 
 ## Previa para celular
 <kbd>
-<img src="./docs/image/image.png" alt="pré-visualização do site Lyrata" width="300px" />
+<img src="./docs/image/depois-pokemon.png" alt="pré-visualização do site Lyrata" width="300px" />
 </kbd>
