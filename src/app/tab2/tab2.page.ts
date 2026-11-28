@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { ChangeDetectorRef, Component } from '@angular/core';
 import { PokeAPIService } from '../services/poke-api.service';
 @Component({
   selector: 'app-tab2',
@@ -21,7 +21,10 @@ export class Tab2Page {
   carregando = false;
   erro = '';
 
-  constructor(private pokeAPIService: PokeAPIService) { }
+  constructor(
+    private pokeAPIService: PokeAPIService,
+    private changeDetector: ChangeDetectorRef
+  ) { }
 
   buscarPokemon() {
     this.carregando = true;
@@ -31,7 +34,7 @@ export class Tab2Page {
       next: (value: any) => {
         this.pokemon.name = value.name;
         this.pokemon.front_default =
-          value.sprites.other.dream_world.front_default || value.sprites.front_default;
+        value.sprites.other.dream_world.front_default || value.sprites.front_default;
         this.pokemon.abilities = value.abilities.map(
           (slot: any) => slot.ability.name
         );
@@ -41,10 +44,13 @@ export class Tab2Page {
         this.pokemon.idPokedex = value.id;
         this.pokemon.order = value.order;
         this.carregando = false;
+        // A resposta chega por subscribe; avisa o Angular para redesenhar a tela.
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.erro = 'Não foi possível buscar o Pokémon. Tente novamente.';
         this.carregando = false;
+        this.changeDetector.markForCheck();
       }
     });
   }

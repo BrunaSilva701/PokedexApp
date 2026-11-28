@@ -1,4 +1,4 @@
-# pokemonApp
+# PokedexApp
 
 ## Objetivo
 Aplicativo mobile que consulta a  API PokéAPI e apresenta informações de Pokémons.
@@ -30,5 +30,5 @@ Aplicativo mobile que consulta a  API PokéAPI e apresenta informações de Pok�
 
 ## Previa para celular
 <kbd>
-<img src="./docs/image/depois-pokemon.png" alt="pré-visualização do site Lyrata" width="300px" />
+<img src="./docs/image/depois-pokemon.png" alt="pré-visualização do app" width="300px" />
 </kbd>

@@ -11,19 +11,12 @@ ion-title{
   text-align: center;
 }
 
-ion-button {
-  --background: #92330b;
-  --color: #ffffff;
-  --border-radius: 15px;
-  padding: 10px 20px;
-  margin-top: 20px;
-}
-
 ion-card{
   --background: #f7dbdb;
   --color: #000000;
   --border-radius: 15px;
   padding: 10px 20px;
+  margin-top: 10px;
 }
 
 ion-list {
@@ -42,4 +35,12 @@ ion-img {
   height: 160px;
   margin: 12px auto;
   object-fit: contain;
+}
+
+ion-button {
+  --background: #92330b;
+  --color: #ffffff;
+  --border-radius: 15px;
+  padding: 10px 20px;
+  margin-top: 10px;
 }

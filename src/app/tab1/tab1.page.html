@@ -5,17 +5,6 @@
 </ion-header>
 
 <ion-content>
-
-      <ion-button
-        expand="block"
-        fill="solid"
-        (click)="buscarPokemon()"
-        [disabled]="carregando"
-      >
-        {{ carregando ? 'Buscando...' : 'Buscar Pokémon' }}
-        <ion-icon name="search" slot="end"></ion-icon>
-      </ion-button>
-
   <ion-text color="danger" *ngIf="erro">
     <p>{{ erro }}</p>
   </ion-text>
@@ -43,4 +32,14 @@
       </ion-list>
     </ion-card-content>
   </ion-card>
+
+   <ion-button
+        expand="block"
+        fill="solid"
+        (click)="buscarPokemon()"
+        [disabled]="carregando"
+      >
+        {{ carregando ? 'Buscando...' : 'Buscar Pokémon' }}
+        <ion-icon name="search" slot="end"></ion-icon>
+      </ion-button>
 </ion-content>
