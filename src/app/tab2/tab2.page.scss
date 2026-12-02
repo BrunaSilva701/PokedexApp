@@ -21,6 +21,7 @@ ion-card{
 
 ion-list {
   border-radius: 12px;
+  background-color: #b2c6f1;
 }
 
 ion-card-title {
@@ -28,6 +29,12 @@ ion-card-title {
   font-size: 1.5rem;
   font-weight: bold;
   color: #174fc7;
+}
+
+ion-item{
+  --background: #e8ecf5;
+  --border-radius: 10px;
+  margin-bottom: 10px;
 }
 
 ion-img {
