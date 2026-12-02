@@ -28,7 +28,7 @@ Aplicativo mobile que consulta a  API PokéAPI e apresenta informações de Pok�
 3. cd NOME
 4. ionic serve
 
-## Previa para celular
+## Prévia para celular
 <kbd>
 <img src="./docs/image/depois-pokemon.png" alt="pré-visualização do app" width="300px" />
 </kbd>
